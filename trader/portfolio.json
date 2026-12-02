@@ -1,27 +1,8 @@
 {
   "created": "2026-06-19",
   "starting_cash": 2003.42,
-  "cash": 1126.48,
+  "cash": 1169.27,
   "positions": [
-    {
-      "ticker": "MSFT",
-      "shares": 0.09,
-      "avg_cost": 416.67,
-      "opened": "2026-06-19",
-      "lots": [
-        {
-          "date": "2026-06-19",
-          "shares": 0.18,
-          "price": 416.67,
-          "imported": true
-        }
-      ],
-      "stop": null,
-      "target": null,
-      "imported": true,
-      "import_date": "2026-06-19",
-      "import_price": 379.4
-    },
     {
       "ticker": "SGOL",
       "shares": 4.6687,

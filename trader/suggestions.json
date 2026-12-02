@@ -1,5 +1,5 @@
 {
-  "next_id": 388,
+  "next_id": 389,
   "suggestions": [
     {
       "id": 1,
@@ -7029,6 +7029,27 @@
       "spy_at_suggestion": 689.81,
       "status": "standalone",
       "outcome": null
+    },
+    {
+      "id": 388,
+      "recorded_at": "2026-12-02T05:06:57Z",
+      "date": "2026-12-02",
+      "action": "sell",
+      "ticker": "MSFT",
+      "price": 475.46,
+      "shares": 0.09,
+      "dollars": 42.79,
+      "thesis": "Pre-committed rule triggered: Dec 1 close $475.46 < $480 review line (#386). Fell -2.41% while QQQ rose +1.80% -- ~4.2 pts of relative weakness on a strong tech day, second straight day of lagging (Nov 30: -1.15% vs QQQ +1.10%). No MSFT-specific news found to explain it. Position is ~2% of equity, so a trim is not meaningful; exit fully.",
+      "confidence": null,
+      "stop": null,
+      "target": null,
+      "horizon_days": null,
+      "spy_at_suggestion": 739.05,
+      "status": "closed",
+      "outcome": {
+        "return_pct": 14.11,
+        "vs_avg_cost": 416.67
+      }
     }
   ]
 }
