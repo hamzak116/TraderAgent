@@ -1,19 +1,19 @@
 # 📈 Portfolio Dashboard
 
-_Research-only paper portfolio — the agent never trades. Updated 2026-12-07 05:06 UTC._
+_Research-only paper portfolio — the agent never trades. Updated 2026-12-08 05:06 UTC._
 
-## $1,954.63  ·  -2.44% total  ·  **ahead of SPY by 0.06%**
+## $1,948.60  ·  -2.74% total  ·  **ahead of SPY by 0.69%**
 
-- Cash: $1,169.27  |  Invested: $785.36
-- Since 2026-06-19: portfolio -2.44% vs SPY -2.50%  →  alpha +0.06%
+- Cash: $1,169.27  |  Invested: $779.33
+- Since 2026-06-19: portfolio -2.74% vs SPY -3.43%  →  alpha +0.69%
 
 ## Positions
 
 | Ticker | Shares | Avg cost | Price | Day | Value | Unreal. | Stop | Target |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| IVV\* | 0.77 | $681.82 | $731.42 | -1.49% | $563.19 | +7.27% | — | — |
-| SGOL\* | 4.6687 | $41.37 | $36.03 | +1.18% | $168.21 | -12.91% | — | — |
-| VXUS\* | 0.67 | $74.64 | $80.53 | -0.93% | $53.96 | +7.89% | — | — |
+| IVV\* | 0.77 | $681.82 | $724.36 | -0.97% | $557.76 | +6.24% | — | — |
+| SGOL\* | 4.6687 | $41.37 | $35.97 | -0.17% | $167.93 | -13.05% | — | — |
+| VXUS\* | 0.67 | $74.64 | $80.06 | -0.58% | $53.64 | +7.26% | — | — |
 
 \* imported holding — Unreal. % is vs your own cost basis.
 
