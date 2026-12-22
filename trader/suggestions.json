@@ -1,5 +1,5 @@
 {
-  "next_id": 389,
+  "next_id": 391,
   "suggestions": [
     {
       "id": 1,
@@ -7050,6 +7050,42 @@
         "return_pct": 14.11,
         "vs_avg_cost": 416.67
       }
+    },
+    {
+      "id": 389,
+      "recorded_at": "2026-12-22T05:02:00Z",
+      "date": "2026-12-22",
+      "action": "watch",
+      "ticker": "NET",
+      "price": 398.0,
+      "shares": null,
+      "dollars": null,
+      "thesis": "Watch, no buy. Closed at a 52-wk high ($398.00, +6.2%) but on 4.45M shares, below its ~4.9M 50-day average (SEPA wants breakout volume 40-50% above average) and ~26% above its 50-day line, so extended. SPY is still below its 50- and 200-day lines. Reconsider only after a market confirmation day and a volume-backed or pullback entry; do not chase above $408.",
+      "confidence": "medium",
+      "stop": null,
+      "target": null,
+      "horizon_days": null,
+      "spy_at_suggestion": 731.48,
+      "status": "standalone",
+      "outcome": null
+    },
+    {
+      "id": 390,
+      "recorded_at": "2026-12-22T05:02:00Z",
+      "date": "2026-12-22",
+      "action": "hold",
+      "ticker": "SGOL",
+      "price": 34.42,
+      "shares": null,
+      "dollars": null,
+      "thesis": "Hold remaining 4.67 sh as hedge. Closed $34.42 (-0.8%) as the 10-year yield went back above 5%. Still above the pre-committed $33.00 line; a close below it means suggest exiting the rest. Wed Dec 23 PCE is the next catalyst.",
+      "confidence": "medium",
+      "stop": null,
+      "target": null,
+      "horizon_days": null,
+      "spy_at_suggestion": 731.48,
+      "status": "standalone",
+      "outcome": null
     }
   ]
 }
