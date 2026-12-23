@@ -1,5 +1,5 @@
 {
-  "next_id": 391,
+  "next_id": 393,
   "suggestions": [
     {
       "id": 1,
@@ -7084,6 +7084,42 @@
       "target": null,
       "horizon_days": null,
       "spy_at_suggestion": 731.48,
+      "status": "standalone",
+      "outcome": null
+    },
+    {
+      "id": 391,
+      "recorded_at": "2026-12-23T05:01:59Z",
+      "date": "2026-12-23",
+      "action": "hold",
+      "ticker": "SGOL",
+      "price": 34.26,
+      "shares": null,
+      "dollars": null,
+      "thesis": "Hold remaining 4.67 sh as hedge. Closed $34.26 (-0.46%), 3.7% above the pre-committed $33.00 exit line. 10-year yield ~5.01% and a hawkish Fed weigh on gold; oil +3.5% and weak consumer confidence helped it off its lows. Nov PCE is due 8:30am ET today; judge on the close, not the first reaction. Close below $33.00 => suggest exiting the rest.",
+      "confidence": "medium",
+      "stop": null,
+      "target": null,
+      "horizon_days": null,
+      "spy_at_suggestion": 728.7,
+      "status": "standalone",
+      "outcome": null
+    },
+    {
+      "id": 392,
+      "recorded_at": "2026-12-23T05:01:59Z",
+      "date": "2026-12-23",
+      "action": "watch",
+      "ticker": "NET",
+      "price": 388.59,
+      "shares": null,
+      "dollars": null,
+      "thesis": "Watch, no buy. Closed $388.59 (-2.4%) on 2.9M shares vs ~4.9M 50-day average: a quiet pullback from the 52-wk high, mildly constructive, but still ~22% above its 50-day line ($317.30) and SPY is below its 50- and 200-day lines. Same conditions as #389; do not chase above $408.",
+      "confidence": "medium",
+      "stop": null,
+      "target": null,
+      "horizon_days": null,
+      "spy_at_suggestion": 728.7,
       "status": "standalone",
       "outcome": null
     }
