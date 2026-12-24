@@ -1,5 +1,5 @@
 {
-  "next_id": 393,
+  "next_id": 395,
   "suggestions": [
     {
       "id": 1,
@@ -7120,6 +7120,42 @@
       "target": null,
       "horizon_days": null,
       "spy_at_suggestion": 728.7,
+      "status": "standalone",
+      "outcome": null
+    },
+    {
+      "id": 393,
+      "recorded_at": "2026-12-24T05:01:52Z",
+      "date": "2026-12-24",
+      "action": "hold",
+      "ticker": "SGOL",
+      "price": 34.43,
+      "shares": null,
+      "dollars": null,
+      "thesis": "Hold remaining 4.67 sh as hedge. Closed $34.43 (+0.5%), 4.2% above the pre-committed $33.00 exit line. Held up despite core PCE at 3.4% y/y (3-yr high) and ~83% odds of a January Fed hike, which are headwinds for gold. Close below $33.00 => suggest exiting the rest.",
+      "confidence": "medium",
+      "stop": null,
+      "target": null,
+      "horizon_days": null,
+      "spy_at_suggestion": 734.44,
+      "status": "standalone",
+      "outcome": null
+    },
+    {
+      "id": 394,
+      "recorded_at": "2026-12-24T05:01:53Z",
+      "date": "2026-12-24",
+      "action": "watch",
+      "ticker": "NET",
+      "price": 395.37,
+      "shares": null,
+      "dollars": null,
+      "thesis": "Watch, no buy. Closed $395.37 (+1.7%) on ~1.8M shares vs ~4.9M 50-day average: near the $398.00 high but without volume, and ~25% above its 50-day line. SPY still below its 50- and 200-day lines, no confirmation day. Same conditions as #389; do not chase above $408.",
+      "confidence": "medium",
+      "stop": null,
+      "target": null,
+      "horizon_days": null,
+      "spy_at_suggestion": 734.44,
       "status": "standalone",
       "outcome": null
     }
