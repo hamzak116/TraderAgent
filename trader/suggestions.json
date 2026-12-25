@@ -1,5 +1,5 @@
 {
-  "next_id": 395,
+  "next_id": 397,
   "suggestions": [
     {
       "id": 1,
@@ -7156,6 +7156,42 @@
       "target": null,
       "horizon_days": null,
       "spy_at_suggestion": 734.44,
+      "status": "standalone",
+      "outcome": null
+    },
+    {
+      "id": 395,
+      "recorded_at": "2026-12-25T05:02:04Z",
+      "date": "2026-12-25",
+      "action": "hold",
+      "ticker": "SGOL",
+      "price": 34.53,
+      "shares": null,
+      "dollars": null,
+      "thesis": "Hold remaining 4.67 sh as hedge. Dec 24 close $34.53 (+0.29%), 4.4% above the pre-committed $33.00 exit line; still below its 50-day ($36.52) and 200-day ($40.54) lines. 10-year yield ~5.03% is a headwind. Close below $33.00 => suggest exiting the rest.",
+      "confidence": "medium",
+      "stop": null,
+      "target": null,
+      "horizon_days": null,
+      "spy_at_suggestion": 740.23,
+      "status": "standalone",
+      "outcome": null
+    },
+    {
+      "id": 396,
+      "recorded_at": "2026-12-25T05:02:05Z",
+      "date": "2026-12-25",
+      "action": "watch",
+      "ticker": "NET",
+      "price": 396.92,
+      "shares": null,
+      "dollars": null,
+      "thesis": "Watch, no buy. Dec 24 close $396.92 (+0.4%) on ~1.2M shares in a half session, just under its $398.00 closing high and ~24% above its 50-day line ($319.70): extended, no volume. SPY is now back above its 50- and 200-day lines, but QQQ is below its 200-day and there is no confirmation day. Needs a market signal plus a volume-backed move or a pullback; do not chase above $408.",
+      "confidence": "medium",
+      "stop": null,
+      "target": null,
+      "horizon_days": null,
+      "spy_at_suggestion": 740.23,
       "status": "standalone",
       "outcome": null
     }
