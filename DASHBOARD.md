@@ -1,6 +1,6 @@
 # 📈 Portfolio Dashboard
 
-_Research-only paper portfolio — the agent never trades. Updated 2026-12-27 05:01 UTC._
+_Research-only paper portfolio — the agent never trades. Updated 2026-12-28 05:01 UTC._
 
 ## $1,955.09  ·  -2.41% total  ·  **behind SPY by 1.54%**
 
