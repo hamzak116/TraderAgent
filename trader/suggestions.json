@@ -1,5 +1,5 @@
 {
-  "next_id": 401,
+  "next_id": 403,
   "suggestions": [
     {
       "id": 1,
@@ -7264,6 +7264,42 @@
       "target": null,
       "horizon_days": null,
       "spy_at_suggestion": 740.23,
+      "status": "standalone",
+      "outcome": null
+    },
+    {
+      "id": 401,
+      "recorded_at": "2026-12-29T05:02:11Z",
+      "date": "2026-12-29",
+      "action": "hold",
+      "ticker": "SGOL",
+      "price": 34.18,
+      "shares": null,
+      "dollars": null,
+      "thesis": "Hold remaining 4.67 sh as hedge. Dec 28 close $34.18 (-1.0%), 3.5% above the pre-committed $33.00 exit line; still below 50-day ($36.41) and 200-day ($40.46). 10-year yield ~5.04% and weak note auctions are headwinds; gold futures +0.4% overnight, with Cuba and China retaliation risk possible support. Close below $33.00 => suggest exiting the rest.",
+      "confidence": "medium",
+      "stop": null,
+      "target": null,
+      "horizon_days": null,
+      "spy_at_suggestion": 738.58,
+      "status": "standalone",
+      "outcome": null
+    },
+    {
+      "id": 402,
+      "recorded_at": "2026-12-29T05:02:12Z",
+      "date": "2026-12-29",
+      "action": "watch",
+      "ticker": "NUE",
+      "price": 278.66,
+      "shares": null,
+      "dollars": null,
+      "thesis": "Watch, no buy. Dec 28 close $278.66 (+1.05%) crossed the $277.65 trigger, but on ~0.6M shares vs the ~2.1M required, and there is no market signal: 2 of 3 conditions unmet. 7.3% above 50-day ($259.58). Needs a market signal plus a close above $277.65 on ~2.1M+ shares; do not chase above $291. Q4 results due Jan 27.",
+      "confidence": "medium",
+      "stop": null,
+      "target": null,
+      "horizon_days": null,
+      "spy_at_suggestion": 738.58,
       "status": "standalone",
       "outcome": null
     }
