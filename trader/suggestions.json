@@ -1,5 +1,5 @@
 {
-  "next_id": 403,
+  "next_id": 406,
   "suggestions": [
     {
       "id": 1,
@@ -7300,6 +7300,60 @@
       "target": null,
       "horizon_days": null,
       "spy_at_suggestion": 738.58,
+      "status": "standalone",
+      "outcome": null
+    },
+    {
+      "id": 403,
+      "recorded_at": "2026-12-30T05:01:52Z",
+      "date": "2026-12-30",
+      "action": "hold",
+      "ticker": "SGOL",
+      "price": 33.68,
+      "shares": null,
+      "dollars": null,
+      "thesis": "Hold remaining 4.67 sh as hedge. Dec 29 close $33.68 (-1.46%), only 2.1% above the pre-committed $33.00 exit line; below 50-day ($36.29) and 200-day ($40.39). Weak 7-year auction, 10-year yield ~5.06% and a strong dollar are headwinds; Fed minutes 2pm ET Dec 30 are the next test. Close below $33.00 => suggest exiting the rest.",
+      "confidence": "low",
+      "stop": null,
+      "target": null,
+      "horizon_days": null,
+      "spy_at_suggestion": 736.27,
+      "status": "standalone",
+      "outcome": null
+    },
+    {
+      "id": 404,
+      "recorded_at": "2026-12-30T05:01:53Z",
+      "date": "2026-12-30",
+      "action": "watch",
+      "ticker": "MCK",
+      "price": 1106.82,
+      "shares": null,
+      "dollars": null,
+      "thesis": "Watch, no buy. Dec 29 close $1,106.82 (+0.76%) crossed the $1,105.04 trigger, but on ~0.37M shares vs the ~1.0M required, and there is no market signal: 2 of 3 conditions unmet. 5.0% above 50-day ($1,054.07). Needs a market signal plus a close above $1,105.04 on ~1.0M+ shares; do not chase above $1,160.",
+      "confidence": "medium",
+      "stop": null,
+      "target": null,
+      "horizon_days": null,
+      "spy_at_suggestion": 736.27,
+      "status": "standalone",
+      "outcome": null
+    },
+    {
+      "id": 405,
+      "recorded_at": "2026-12-30T05:01:55Z",
+      "date": "2026-12-30",
+      "action": "watch",
+      "ticker": "NUE",
+      "price": 283.85,
+      "shares": null,
+      "dollars": null,
+      "thesis": "Watch, no buy. Dec 29 close $283.85 (+1.86%) is a second close above the $277.65 trigger, but on ~0.83M shares vs the ~2.1M required, and there is no market signal. 9.1% above 50-day ($260.13) and 2.5% below the $291 do-not-chase limit. Needs a market signal plus ~2.1M+ shares. Q4 results due Jan 27.",
+      "confidence": "medium",
+      "stop": null,
+      "target": null,
+      "horizon_days": null,
+      "spy_at_suggestion": 736.27,
       "status": "standalone",
       "outcome": null
     }
